@@ -21,10 +21,10 @@
 <!-- BEGIN:PROSE -->
 37 repositories, 12 of them public, 1,536 commits between them.
 Mostly C++ 29%, JavaScript 27%, Python 10%, across 21 languages and 50 MB of tracked source.
-193 active days in the last year, longest run 123.
+194 active days in the last year, longest run 124.
 24% of commits land between 23:00 and 06:00, and the single busiest hour of the week is
 Sunday at 01:00.
-Last push 13 hours ago to [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) - `chore: rebuild profile [skip ci]`.
+Last push 11 hours ago to [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) - `chore: rebuild profile [skip ci]`.
 <!-- END:PROSE -->
 
 ## Work
@@ -86,81 +86,81 @@ A real next-token distribution from `llama3.1:8b`, measured on the machine descr
 No model runs to serve this page: the probabilities were computed once and committed, so the
 game has no runtime at all.
 
-> An 8 GB graphics card can comfortably run a model with about **___**
+> When a model does not fit in VRAM, the runtime will **___**
 
 Which token does the model rank first? Open one to find out.
 
-<details><summary><code>1</code></summary>
+<details><summary><code>display</code></summary>
 
-**No.** `1` is rank 5 at 14.3%. The model wanted `100` at 34.4%.
-
-| rank | token | probability | surprisal |
-|---|---|---|---|
-| 1 | `100` | 34.4% | 1.54 bits |
-| 2 | `10` | 19.0% | 2.39 bits |
-| 3 | `20` | 17.3% | 2.53 bits |
-| 4 | `200` | 15.0% | 2.73 bits |
-| 5 | `1` | 14.3% | 2.81 bits |
-
-</details>
-
-<details><summary><code>20</code></summary>
-
-**No.** `20` is rank 3 at 17.3%. The model wanted `100` at 34.4%.
+**Correct.** The model's top token, at **28.9%** of the visible mass, carrying 1.79 bits.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `100` | 34.4% | 1.54 bits |
-| 2 | `10` | 19.0% | 2.39 bits |
-| 3 | `20` | 17.3% | 2.53 bits |
-| 4 | `200` | 15.0% | 2.73 bits |
-| 5 | `1` | 14.3% | 2.81 bits |
+| 1 | `display` | 28.9% | 1.79 bits |
+| 2 | `attempt` | 25.2% | 1.99 bits |
+| 3 | `throw` | 17.6% | 2.50 bits |
+| 4 | `autom` | 15.4% | 2.70 bits |
+| 5 | `switch` | 13.0% | 2.95 bits |
 
 </details>
 
-<details><summary><code>200</code></summary>
+<details><summary><code>attempt</code></summary>
 
-**No.** `200` is rank 4 at 15.0%. The model wanted `100` at 34.4%.
+**No.** `attempt` is rank 2 at 25.2%. The model wanted `display` at 28.9%.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `100` | 34.4% | 1.54 bits |
-| 2 | `10` | 19.0% | 2.39 bits |
-| 3 | `20` | 17.3% | 2.53 bits |
-| 4 | `200` | 15.0% | 2.73 bits |
-| 5 | `1` | 14.3% | 2.81 bits |
+| 1 | `display` | 28.9% | 1.79 bits |
+| 2 | `attempt` | 25.2% | 1.99 bits |
+| 3 | `throw` | 17.6% | 2.50 bits |
+| 4 | `autom` | 15.4% | 2.70 bits |
+| 5 | `switch` | 13.0% | 2.95 bits |
 
 </details>
 
-<details><summary><code>10</code></summary>
+<details><summary><code>throw</code></summary>
 
-**No.** `10` is rank 2 at 19.0%. The model wanted `100` at 34.4%.
+**No.** `throw` is rank 3 at 17.6%. The model wanted `display` at 28.9%.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `100` | 34.4% | 1.54 bits |
-| 2 | `10` | 19.0% | 2.39 bits |
-| 3 | `20` | 17.3% | 2.53 bits |
-| 4 | `200` | 15.0% | 2.73 bits |
-| 5 | `1` | 14.3% | 2.81 bits |
+| 1 | `display` | 28.9% | 1.79 bits |
+| 2 | `attempt` | 25.2% | 1.99 bits |
+| 3 | `throw` | 17.6% | 2.50 bits |
+| 4 | `autom` | 15.4% | 2.70 bits |
+| 5 | `switch` | 13.0% | 2.95 bits |
 
 </details>
 
-<details><summary><code>100</code></summary>
+<details><summary><code>switch</code></summary>
 
-**Correct.** The model's top token, at **34.4%** of the visible mass, carrying 1.54 bits.
+**No.** `switch` is rank 5 at 13.0%. The model wanted `display` at 28.9%.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `100` | 34.4% | 1.54 bits |
-| 2 | `10` | 19.0% | 2.39 bits |
-| 3 | `20` | 17.3% | 2.53 bits |
-| 4 | `200` | 15.0% | 2.73 bits |
-| 5 | `1` | 14.3% | 2.81 bits |
+| 1 | `display` | 28.9% | 1.79 bits |
+| 2 | `attempt` | 25.2% | 1.99 bits |
+| 3 | `throw` | 17.6% | 2.50 bits |
+| 4 | `autom` | 15.4% | 2.70 bits |
+| 5 | `switch` | 13.0% | 2.95 bits |
 
 </details>
 
-Today's puzzle carries **2.23 bits** of entropy out of a possible
+<details><summary><code>autom</code></summary>
+
+**No.** `autom` is rank 4 at 15.4%. The model wanted `display` at 28.9%.
+
+| rank | token | probability | surprisal |
+|---|---|---|---|
+| 1 | `display` | 28.9% | 1.79 bits |
+| 2 | `attempt` | 25.2% | 1.99 bits |
+| 3 | `throw` | 17.6% | 2.50 bits |
+| 4 | `autom` | 15.4% | 2.70 bits |
+| 5 | `switch` | 13.0% | 2.95 bits |
+
+</details>
+
+Today's puzzle carries **2.26 bits** of entropy out of a possible
 2.32, which is the polite way of saying the model is not confident either.
 A new one appears every day.
 
@@ -331,7 +331,7 @@ work look thinner than it is; their links are omitted rather than dangled.
 | Repo | Language | Commits | Size | Last push | |
 |---|---|---|---|---|---|
 | [`Priyanka_joshi`](https://github.com/UbhayAab/Priyanka_joshi) | JavaScript | 628 | 285 MB | 2025-03-27 |  |
-| [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) | JavaScript | 379 | 945 KB | 2026-12-04 | Config files for my GitHub profile. |
+| [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) | JavaScript | 380 | 978 KB | 2026-12-04 | Config files for my GitHub profile. |
 | [`dek`](https://github.com/UbhayAab/dek) | TypeScript | 248 | 47 MB | 2026-11-12 | Soop - invite-only team chat. A Redtree product. |
 | [`JCF`](https://github.com/UbhayAab/JCF) | JavaScript | 179 | 2.4 MB | 2026-11-28 | Jarurat Care Foundation: HOPE Circle page and the Patient Navigator portal frontend. |
 | [`soop`](https://github.com/UbhayAab/soop) | JavaScript | 178 | 41 MB | 2026-09-14 | Soop - invite-only team chat. A Redtree product. |
@@ -380,11 +380,11 @@ work look thinner than it is; their links are omitted rather than dangled.
 
 <p align="center">
 <sub>
-Generated 05 Dec 2026 02:17 IST from 4 GraphQL points in 6.1s.
-Run #377. Rebuilds every 6 hours and on every push.
+Generated 05 Dec 2026 13:12 IST from 4 GraphQL points in 4.8s.
+Run #378. Rebuilds every 6 hours and on every push.
 <br>
 <b>This run could not see 31 private repositories</b>, so their numbers are carried
-forward from 04 Dec 2026 13:24 rather than dropped.
+forward from 05 Dec 2026 02:17 rather than dropped.
 <br>
 Every image on this page is generated by <a href="./scripts">a script in this repo</a> and committed as a file.
 Nothing is fetched from a third-party image service, so nothing here can break when one of them goes down.
