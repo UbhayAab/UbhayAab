@@ -21,10 +21,10 @@
 <!-- BEGIN:PROSE -->
 37 repositories, 12 of them public, 1,536 commits between them.
 Mostly C++ 29%, JavaScript 27%, Python 10%, across 21 languages and 50 MB of tracked source.
-195 active days in the last year, longest run 125.
+196 active days in the last year, longest run 126.
 24% of commits land between 23:00 and 06:00, and the single busiest hour of the week is
 Sunday at 01:00.
-Last push 13 hours ago to [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) - `chore: rebuild profile [skip ci]`.
+Last push 12 hours ago to [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) - `chore: rebuild profile [skip ci]`.
 <!-- END:PROSE -->
 
 ## Work
@@ -86,81 +86,81 @@ A real next-token distribution from `llama3.1:8b`, measured on the machine descr
 No model runs to serve this page: the probabilities were computed once and committed, so the
 game has no runtime at all.
 
-> The reason JavaScript has two equality operators is **___**
+> The correct number of retries for a network call is **___**
 
 Which token does the model rank first? Open one to find out.
 
-<details><summary><code>to</code></summary>
+<details><summary><code>...</code></summary>
 
-**No.** `to` is rank 5 at 6.7%. The model wanted `because` at 61.9%.
+**No.** `...` is rank 3 at 25.0%. The model wanted `typically` at 31.3%.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `because` | 61.9% | 0.69 bits |
-| 2 | `due` | 13.2% | 2.92 bits |
-| 3 | `a` | 10.6% | 3.24 bits |
-| 4 | `...` | 7.6% | 3.72 bits |
-| 5 | `to` | 6.7% | 3.91 bits |
+| 1 | `typically` | 31.3% | 1.68 bits |
+| 2 | `a` | 25.2% | 1.99 bits |
+| 3 | `...` | 25.0% | 2.00 bits |
+| 4 | `usually` | 11.7% | 3.09 bits |
+| 5 | `three` | 6.8% | 3.88 bits |
 
 </details>
 
-<details><summary><code>due</code></summary>
+<details><summary><code>usually</code></summary>
 
-**No.** `due` is rank 2 at 13.2%. The model wanted `because` at 61.9%.
-
-| rank | token | probability | surprisal |
-|---|---|---|---|
-| 1 | `because` | 61.9% | 0.69 bits |
-| 2 | `due` | 13.2% | 2.92 bits |
-| 3 | `a` | 10.6% | 3.24 bits |
-| 4 | `...` | 7.6% | 3.72 bits |
-| 5 | `to` | 6.7% | 3.91 bits |
-
-</details>
-
-<details><summary><code>because</code></summary>
-
-**Correct.** The model's top token, at **61.9%** of the visible mass, carrying 0.69 bits.
+**No.** `usually` is rank 4 at 11.7%. The model wanted `typically` at 31.3%.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `because` | 61.9% | 0.69 bits |
-| 2 | `due` | 13.2% | 2.92 bits |
-| 3 | `a` | 10.6% | 3.24 bits |
-| 4 | `...` | 7.6% | 3.72 bits |
-| 5 | `to` | 6.7% | 3.91 bits |
+| 1 | `typically` | 31.3% | 1.68 bits |
+| 2 | `a` | 25.2% | 1.99 bits |
+| 3 | `...` | 25.0% | 2.00 bits |
+| 4 | `usually` | 11.7% | 3.09 bits |
+| 5 | `three` | 6.8% | 3.88 bits |
 
 </details>
 
 <details><summary><code>a</code></summary>
 
-**No.** `a` is rank 3 at 10.6%. The model wanted `because` at 61.9%.
+**No.** `a` is rank 2 at 25.2%. The model wanted `typically` at 31.3%.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `because` | 61.9% | 0.69 bits |
-| 2 | `due` | 13.2% | 2.92 bits |
-| 3 | `a` | 10.6% | 3.24 bits |
-| 4 | `...` | 7.6% | 3.72 bits |
-| 5 | `to` | 6.7% | 3.91 bits |
+| 1 | `typically` | 31.3% | 1.68 bits |
+| 2 | `a` | 25.2% | 1.99 bits |
+| 3 | `...` | 25.0% | 2.00 bits |
+| 4 | `usually` | 11.7% | 3.09 bits |
+| 5 | `three` | 6.8% | 3.88 bits |
 
 </details>
 
-<details><summary><code>...</code></summary>
+<details><summary><code>three</code></summary>
 
-**No.** `...` is rank 4 at 7.6%. The model wanted `because` at 61.9%.
+**No.** `three` is rank 5 at 6.8%. The model wanted `typically` at 31.3%.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `because` | 61.9% | 0.69 bits |
-| 2 | `due` | 13.2% | 2.92 bits |
-| 3 | `a` | 10.6% | 3.24 bits |
-| 4 | `...` | 7.6% | 3.72 bits |
-| 5 | `to` | 6.7% | 3.91 bits |
+| 1 | `typically` | 31.3% | 1.68 bits |
+| 2 | `a` | 25.2% | 1.99 bits |
+| 3 | `...` | 25.0% | 2.00 bits |
+| 4 | `usually` | 11.7% | 3.09 bits |
+| 5 | `three` | 6.8% | 3.88 bits |
 
 </details>
 
-Today's puzzle carries **1.70 bits** of entropy out of a possible
+<details><summary><code>typically</code></summary>
+
+**Correct.** The model's top token, at **31.3%** of the visible mass, carrying 1.68 bits.
+
+| rank | token | probability | surprisal |
+|---|---|---|---|
+| 1 | `typically` | 31.3% | 1.68 bits |
+| 2 | `a` | 25.2% | 1.99 bits |
+| 3 | `...` | 25.0% | 2.00 bits |
+| 4 | `usually` | 11.7% | 3.09 bits |
+| 5 | `three` | 6.8% | 3.88 bits |
+
+</details>
+
+Today's puzzle carries **2.15 bits** of entropy out of a possible
 2.32, which is the polite way of saying the model is not confident either.
 A new one appears every day.
 
@@ -331,7 +331,7 @@ work look thinner than it is; their links are omitted rather than dangled.
 | Repo | Language | Commits | Size | Last push | |
 |---|---|---|---|---|---|
 | [`Priyanka_joshi`](https://github.com/UbhayAab/Priyanka_joshi) | JavaScript | 628 | 285 MB | 2025-03-27 |  |
-| [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) | JavaScript | 383 | 1.0 MB | 2026-12-06 | Config files for my GitHub profile. |
+| [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) | JavaScript | 384 | 1.0 MB | 2026-12-06 | Config files for my GitHub profile. |
 | [`dek`](https://github.com/UbhayAab/dek) | TypeScript | 248 | 47 MB | 2026-11-12 | Soop - invite-only team chat. A Redtree product. |
 | [`JCF`](https://github.com/UbhayAab/JCF) | JavaScript | 179 | 2.4 MB | 2026-11-28 | Jarurat Care Foundation: HOPE Circle page and the Patient Navigator portal frontend. |
 | [`soop`](https://github.com/UbhayAab/soop) | JavaScript | 178 | 41 MB | 2026-09-14 | Soop - invite-only team chat. A Redtree product. |
@@ -380,11 +380,11 @@ work look thinner than it is; their links are omitted rather than dangled.
 
 <p align="center">
 <sub>
-Generated 07 Dec 2026 01:58 IST from 4 GraphQL points in 5.6s.
-Run #381. Rebuilds every 6 hours and on every push.
+Generated 07 Dec 2026 13:33 IST from 4 GraphQL points in 4.8s.
+Run #382. Rebuilds every 6 hours and on every push.
 <br>
 <b>This run could not see 31 private repositories</b>, so their numbers are carried
-forward from 06 Dec 2026 12:58 rather than dropped.
+forward from 07 Dec 2026 01:58 rather than dropped.
 <br>
 Every image on this page is generated by <a href="./scripts">a script in this repo</a> and committed as a file.
 Nothing is fetched from a third-party image service, so nothing here can break when one of them goes down.
