@@ -19,12 +19,12 @@
 </p>
 
 <!-- BEGIN:PROSE -->
-37 repositories, 12 of them public, 1,536 commits between them.
+37 repositories, 13 of them public, 1,536 commits between them.
 Mostly C++ 29%, JavaScript 27%, Python 10%, across 21 languages and 50 MB of tracked source.
-198 active days in the last year, longest run 128.
+199 active days in the last year, longest run 129.
 24% of commits land between 23:00 and 06:00, and the single busiest hour of the week is
 Sunday at 01:00.
-Last push 17 hours ago to [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) - `chore: rebuild profile [skip ci]`.
+Last push 13 hours ago to [`jcf-system-design`](https://github.com/UbhayAab/jcf-system-design) - `docs: full animated design site for Patient Navigator, Dek and Arc (H…`.
 <!-- END:PROSE -->
 
 ## Work
@@ -86,81 +86,81 @@ A real next-token distribution from `llama3.1:8b`, measured on the machine descr
 No model runs to serve this page: the probabilities were computed once and committed, so the
 game has no runtime at all.
 
-> The difference between a fork and a thread is **___**
+> A benchmark that cannot be reproduced is just **___**
 
 Which token does the model rank first? Open one to find out.
 
-<details><summary><code>that</code></summary>
+<details><summary><code>an</code></summary>
 
-**Correct.** The model's top token, at **28.7%** of the visible mass, carrying 1.80 bits.
+**No.** `an` is rank 4 at 5.4%. The model wanted `a` at 51.5%.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `that` | 28.7% | 1.80 bits |
-| 2 | `a` | 25.0% | 2.00 bits |
-| 3 | `often` | 18.8% | 2.41 bits |
-| 4 | `...` | 16.2% | 2.62 bits |
-| 5 | `in` | 11.3% | 3.14 bits |
+| 1 | `a` | 51.5% | 0.96 bits |
+| 2 | `...` | 20.2% | 2.30 bits |
+| 3 | `not` | 18.2% | 2.45 bits |
+| 4 | `an` | 5.4% | 4.21 bits |
+| 5 | `use` | 4.7% | 4.42 bits |
 
 </details>
 
-<details><summary><code>in</code></summary>
+<details><summary><code>use</code></summary>
 
-**No.** `in` is rank 5 at 11.3%. The model wanted `that` at 28.7%.
-
-| rank | token | probability | surprisal |
-|---|---|---|---|
-| 1 | `that` | 28.7% | 1.80 bits |
-| 2 | `a` | 25.0% | 2.00 bits |
-| 3 | `often` | 18.8% | 2.41 bits |
-| 4 | `...` | 16.2% | 2.62 bits |
-| 5 | `in` | 11.3% | 3.14 bits |
-
-</details>
-
-<details><summary><code>often</code></summary>
-
-**No.** `often` is rank 3 at 18.8%. The model wanted `that` at 28.7%.
+**No.** `use` is rank 5 at 4.7%. The model wanted `a` at 51.5%.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `that` | 28.7% | 1.80 bits |
-| 2 | `a` | 25.0% | 2.00 bits |
-| 3 | `often` | 18.8% | 2.41 bits |
-| 4 | `...` | 16.2% | 2.62 bits |
-| 5 | `in` | 11.3% | 3.14 bits |
-
-</details>
-
-<details><summary><code>...</code></summary>
-
-**No.** `...` is rank 4 at 16.2%. The model wanted `that` at 28.7%.
-
-| rank | token | probability | surprisal |
-|---|---|---|---|
-| 1 | `that` | 28.7% | 1.80 bits |
-| 2 | `a` | 25.0% | 2.00 bits |
-| 3 | `often` | 18.8% | 2.41 bits |
-| 4 | `...` | 16.2% | 2.62 bits |
-| 5 | `in` | 11.3% | 3.14 bits |
+| 1 | `a` | 51.5% | 0.96 bits |
+| 2 | `...` | 20.2% | 2.30 bits |
+| 3 | `not` | 18.2% | 2.45 bits |
+| 4 | `an` | 5.4% | 4.21 bits |
+| 5 | `use` | 4.7% | 4.42 bits |
 
 </details>
 
 <details><summary><code>a</code></summary>
 
-**No.** `a` is rank 2 at 25.0%. The model wanted `that` at 28.7%.
+**Correct.** The model's top token, at **51.5%** of the visible mass, carrying 0.96 bits.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `that` | 28.7% | 1.80 bits |
-| 2 | `a` | 25.0% | 2.00 bits |
-| 3 | `often` | 18.8% | 2.41 bits |
-| 4 | `...` | 16.2% | 2.62 bits |
-| 5 | `in` | 11.3% | 3.14 bits |
+| 1 | `a` | 51.5% | 0.96 bits |
+| 2 | `...` | 20.2% | 2.30 bits |
+| 3 | `not` | 18.2% | 2.45 bits |
+| 4 | `an` | 5.4% | 4.21 bits |
+| 5 | `use` | 4.7% | 4.42 bits |
 
 </details>
 
-Today's puzzle carries **2.25 bits** of entropy out of a possible
+<details><summary><code>...</code></summary>
+
+**No.** `...` is rank 2 at 20.2%. The model wanted `a` at 51.5%.
+
+| rank | token | probability | surprisal |
+|---|---|---|---|
+| 1 | `a` | 51.5% | 0.96 bits |
+| 2 | `...` | 20.2% | 2.30 bits |
+| 3 | `not` | 18.2% | 2.45 bits |
+| 4 | `an` | 5.4% | 4.21 bits |
+| 5 | `use` | 4.7% | 4.42 bits |
+
+</details>
+
+<details><summary><code>not</code></summary>
+
+**No.** `not` is rank 3 at 18.2%. The model wanted `a` at 51.5%.
+
+| rank | token | probability | surprisal |
+|---|---|---|---|
+| 1 | `a` | 51.5% | 0.96 bits |
+| 2 | `...` | 20.2% | 2.30 bits |
+| 3 | `not` | 18.2% | 2.45 bits |
+| 4 | `an` | 5.4% | 4.21 bits |
+| 5 | `use` | 4.7% | 4.42 bits |
+
+</details>
+
+Today's puzzle carries **1.84 bits** of entropy out of a possible
 2.32, which is the polite way of saying the model is not confident either.
 A new one appears every day.
 
@@ -331,7 +331,7 @@ work look thinner than it is; their links are omitted rather than dangled.
 | Repo | Language | Commits | Size | Last push | |
 |---|---|---|---|---|---|
 | [`Priyanka_joshi`](https://github.com/UbhayAab/Priyanka_joshi) | JavaScript | 628 | 285 MB | 2025-03-27 |  |
-| [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) | JavaScript | 387 | 1.1 MB | 2026-12-08 | Config files for my GitHub profile. |
+| [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) | JavaScript | 388 | 1.1 MB | 2026-12-09 | Config files for my GitHub profile. |
 | [`dek`](https://github.com/UbhayAab/dek) | TypeScript | 248 | 47 MB | 2026-11-12 | Soop - invite-only team chat. A Redtree product. |
 | [`JCF`](https://github.com/UbhayAab/JCF) | JavaScript | 179 | 2.4 MB | 2026-11-28 | Jarurat Care Foundation: HOPE Circle page and the Patient Navigator portal frontend. |
 | [`soop`](https://github.com/UbhayAab/soop) | JavaScript | 178 | 41 MB | 2026-09-14 | Soop - invite-only team chat. A Redtree product. |
@@ -359,6 +359,7 @@ work look thinner than it is; their links are omitted rather than dangled.
 | [`context-lab`](https://github.com/UbhayAab/context-lab) | TypeScript | 4 | 251 KB | 2026-11-16 | Test a context release across agent harnesses and models (Claude Code, Codex, Grok B |
 | [`Meloaa`](https://github.com/UbhayAab/Meloaa) | HTML | 4 | 64 KB | 2026-02-25 | Assignment |
 | [`JCF-Gda31885`](https://github.com/UbhayAab/JCF-Gda31885) | CSS | 3 | 960 KB | 2024-11-05 |  |
+| [`jcf-system-design`](https://github.com/UbhayAab/jcf-system-design) | JavaScript | 2 | 9.4 MB | 2026-12-09 | HLD and LLD of Patient Navigator, Dek and Arc, with their code (no data, no keys) |
 | [`AyuSSm`](https://github.com/UbhayAab/AyuSSm) | Python | 2 | 31 KB | 2025-05-11 |  |
 | [`whatsapp_automation`](https://github.com/UbhayAab/whatsapp_automation) | JavaScript | 2 | 259 KB | 2025-04-19 |  |
 | [`ean_gen`](https://github.com/UbhayAab/ean_gen) | HTML | 1 | 6.0 KB | 2026-09-10 | Simpe Generate EAN Stickers. Bring your own EANs |
@@ -380,11 +381,11 @@ work look thinner than it is; their links are omitted rather than dangled.
 
 <p align="center">
 <sub>
-Generated 09 Dec 2026 16:46 IST from 4 GraphQL points in 5.6s.
-Run #385. Rebuilds every 6 hours and on every push.
+Generated 10 Dec 2026 08:28 IST from 4 GraphQL points in 5.4s.
+Run #386. Rebuilds every 6 hours and on every push.
 <br>
 <b>This run could not see 31 private repositories</b>, so their numbers are carried
-forward from 08 Dec 2026 23:49 rather than dropped.
+forward from 09 Dec 2026 16:46 rather than dropped.
 <br>
 Every image on this page is generated by <a href="./scripts">a script in this repo</a> and committed as a file.
 Nothing is fetched from a third-party image service, so nothing here can break when one of them goes down.
