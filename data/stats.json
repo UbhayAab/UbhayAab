@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-12T09:30:41.350Z",
+  "generatedAt": "2026-12-13T04:22:21.984Z",
   "generatedBy": "scripts/gen-stats.mjs",
   "graphqlCost": 4,
-  "runId": 389,
+  "runId": 390,
   "tz": "Asia/Kolkata",
   "profile": {
     "login": "UbhayAab",
     "name": null,
     "createdAt": "2020-10-18T03:31:03Z",
-    "accountAgeDays": 2246,
+    "accountAgeDays": 2247,
     "followers": 2,
     "following": 0
   },
@@ -21,18 +21,18 @@
     "totalCommits": 1536
   },
   "contributions": {
-    "lastYear": 6763,
-    "commits": 913,
+    "lastYear": 6838,
+    "commits": 914,
     "repositoriesCreated": 12,
     "activeDays": 200,
-    "trackedDays": 371,
+    "trackedDays": 365,
     "busiestDay": {
       "date": "2026-10-28",
       "contributionCount": 228,
       "weekday": 3
     },
-    "longestStreak": 130,
-    "currentStreak": 130
+    "longestStreak": 132,
+    "currentStreak": 132
   },
   "languages": [
     {
@@ -419,7 +419,7 @@
       "languageColor": "#f1e05a",
       "commits": 628,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "UbhayAab",
@@ -427,12 +427,12 @@
       "description": "Config files for my GitHub profile.",
       "isPrivate": false,
       "stars": 0,
-      "diskKB": 1222,
-      "pushedAt": "2026-12-11T15:01:23Z",
+      "diskKB": 1227,
+      "pushedAt": "2026-12-12T09:30:42Z",
       "createdAt": "2021-03-24T23:51:31Z",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "commits": 391,
+      "commits": 392,
       "topics": [
         "config",
         "github-config"
@@ -479,7 +479,7 @@
       "languageColor": "#f1e05a",
       "commits": 178,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "trackerz",
@@ -494,7 +494,7 @@
       "languageColor": "#f1e05a",
       "commits": 135,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "kdp-ads-brain",
@@ -509,7 +509,7 @@
       "languageColor": "#3572A5",
       "commits": 126,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "illustrated-book-content-engine",
@@ -524,7 +524,7 @@
       "languageColor": "#3572A5",
       "commits": 119,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "public-complaint-hub",
@@ -539,7 +539,7 @@
       "languageColor": "#3178c6",
       "commits": 102,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "kdp-ads-dashboard",
@@ -568,7 +568,7 @@
       "languageColor": "#f1e05a",
       "commits": 28,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "hearth-web",
@@ -597,7 +597,7 @@
       "languageColor": "#3572A5",
       "commits": 27,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "kpicomp",
@@ -612,7 +612,7 @@
       "languageColor": "#3178c6",
       "commits": 25,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "JCF-Mailer-v2",
@@ -641,7 +641,7 @@
       "languageColor": "#f1e05a",
       "commits": 23,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "hearth",
@@ -656,7 +656,7 @@
       "languageColor": "#f1e05a",
       "commits": 21,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "continuity",
@@ -671,7 +671,7 @@
       "languageColor": "#3572A5",
       "commits": 21,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "UbhayAab.github.io",
@@ -700,7 +700,7 @@
       "languageColor": "#3178c6",
       "commits": 11,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "EggAplha",
@@ -715,7 +715,7 @@
       "languageColor": "#e34c26",
       "commits": 8,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "maya-bridge-demo-canva-artifact",
@@ -744,7 +744,7 @@
       "languageColor": "#A97BFF",
       "commits": 7,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "Ngo_SafaltaSetu",
@@ -759,7 +759,7 @@
       "languageColor": "#e34c26",
       "commits": 6,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "robotics",
@@ -788,7 +788,7 @@
       "languageColor": "#DA5B0B",
       "commits": 5,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "jcf-system-design",
@@ -831,7 +831,7 @@
       "languageColor": "#e34c26",
       "commits": 4,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "JCF-Gda31885",
@@ -846,7 +846,7 @@
       "languageColor": "#663399",
       "commits": 3,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "AyuSSm",
@@ -875,7 +875,7 @@
       "languageColor": "#f1e05a",
       "commits": 2,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "ean_gen",
@@ -904,7 +904,7 @@
       "languageColor": "#e34c26",
       "commits": 1,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "EmailScraper_JCF",
@@ -919,7 +919,7 @@
       "languageColor": "#3572A5",
       "commits": 1,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "Ubhay",
@@ -934,7 +934,7 @@
       "languageColor": "#f1e05a",
       "commits": 1,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "Neemans",
@@ -949,7 +949,7 @@
       "languageColor": "#663399",
       "commits": 1,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "llama.cpp-ubhay",
@@ -964,7 +964,7 @@
       "languageColor": "#f34b7d",
       "commits": 1,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "cleanedemails",
@@ -979,7 +979,7 @@
       "languageColor": "#3572A5",
       "commits": 1,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "Ollama-gemma4",
@@ -994,7 +994,7 @@
       "languageColor": "#3572A5",
       "commits": 1,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "Midjourney-bot",
@@ -1009,7 +1009,7 @@
       "languageColor": "#3572A5",
       "commits": 1,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "KDP-bot",
@@ -1024,7 +1024,7 @@
       "languageColor": "#3572A5",
       "commits": 1,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "Patient-Navigator",
@@ -1039,7 +1039,7 @@
       "languageColor": null,
       "commits": 0,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     },
     {
       "name": "replitool",
@@ -1054,71 +1054,78 @@
       "languageColor": null,
       "commits": 0,
       "topics": [],
-      "staleSince": "2026-12-11T15:01:21.782Z"
+      "staleSince": "2026-12-12T09:30:41.350Z"
     }
   ],
   "latestCommit": {
     "repo": "UbhayAab",
     "message": "chore: rebuild profile [skip ci]",
-    "at": "2026-12-11T15:01:22Z",
-    "ago": "18 hours ago",
-    "oid": "dfbc1c8"
+    "at": "2026-12-12T09:30:41Z",
+    "ago": "19 hours ago",
+    "oid": "aaad31f"
   },
   "recentCommits": [
     {
       "repo": "UbhayAab",
       "message": "chore: rebuild profile [skip ci]",
+      "at": "2026-12-12T09:30:41Z",
+      "ago": "19 hours ago",
+      "oid": "aaad31f"
+    },
+    {
+      "repo": "UbhayAab",
+      "message": "chore: rebuild profile [skip ci]",
       "at": "2026-12-11T15:01:22Z",
-      "ago": "18 hours ago",
+      "ago": "2 days ago",
       "oid": "dfbc1c8"
     },
     {
       "repo": "UbhayAab",
       "message": "chore: rebuild profile [skip ci]",
       "at": "2026-12-10T22:37:15Z",
-      "ago": "1 day ago",
+      "ago": "2 days ago",
       "oid": "1ec9b72"
     },
     {
       "repo": "jcf-system-design",
       "message": "docs: all projects - code of 19 more projects (no data, no keys) and …",
       "at": "2026-12-10T07:37:03Z",
-      "ago": "2 days ago",
+      "ago": "3 days ago",
       "oid": "f7126e5"
     },
     {
       "repo": "jcf-system-design",
       "message": "docs: TPM interview prep section (playbook, systems 101, my systems, …",
       "at": "2026-12-10T07:15:45Z",
-      "ago": "2 days ago",
+      "ago": "3 days ago",
       "oid": "15727e3"
     },
     {
       "repo": "UbhayAab",
       "message": "chore: rebuild profile [skip ci]",
       "at": "2026-12-10T02:58:20Z",
-      "ago": "2 days ago",
+      "ago": "3 days ago",
       "oid": "44b7ff4"
     },
     {
       "repo": "jcf-system-design",
       "message": "docs: full animated design site for Patient Navigator, Dek and Arc (H…",
       "at": "2026-12-09T14:27:54Z",
-      "ago": "3 days ago",
+      "ago": "4 days ago",
       "oid": "59fb9f1"
     },
     {
       "repo": "jcf-system-design",
       "message": "JCF systems design: Patient Navigator, Dek and Arc code (no data, no …",
       "at": "2026-12-09T14:07:14Z",
-      "ago": "3 days ago",
+      "ago": "4 days ago",
       "oid": "a058da7"
     },
     {
       "repo": "UbhayAab",
       "message": "chore: rebuild profile [skip ci]",
       "at": "2026-12-09T11:16:10Z",
-      "ago": "3 days ago",
+      "ago": "4 days ago",
       "oid": "8a54f40"
     },
     {
@@ -1132,53 +1139,18 @@
       "repo": "UbhayAab",
       "message": "chore: rebuild profile [skip ci]",
       "at": "2026-12-08T01:57:38Z",
-      "ago": "4 days ago",
+      "ago": "5 days ago",
       "oid": "3214dad"
     },
     {
       "repo": "UbhayAab",
       "message": "chore: rebuild profile [skip ci]",
       "at": "2026-12-07T08:03:27Z",
-      "ago": "5 days ago",
-      "oid": "f9f0d69"
-    },
-    {
-      "repo": "UbhayAab",
-      "message": "chore: rebuild profile [skip ci]",
-      "at": "2026-12-06T20:28:25Z",
       "ago": "6 days ago",
-      "oid": "6a85460"
+      "oid": "f9f0d69"
     }
   ],
   "calendar": [
-    {
-      "date": "2025-12-07",
-      "count": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 9
-    },
-    {
-      "date": "2025-12-11",
-      "count": 8
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0
@@ -2633,10 +2605,14 @@
     },
     {
       "date": "2026-12-12",
-      "count": 0
+      "count": 3
+    },
+    {
+      "date": "2026-12-13",
+      "count": 72
     }
   ],
-  "elapsedMs": 5025,
+  "elapsedMs": 4587,
   "partialVisibility": {
     "missingCount": 31,
     "missingNames": [
@@ -2672,7 +2648,7 @@
       "Patient-Navigator",
       "replitool"
     ],
-    "lastFullRun": "2026-12-11T15:01:21.782Z",
+    "lastFullRun": "2026-12-12T09:30:41.350Z",
     "reason": "the token used for this run cannot see these repositories"
   }
 }
