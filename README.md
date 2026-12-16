@@ -19,12 +19,12 @@
 </p>
 
 <!-- BEGIN:PROSE -->
-37 repositories, 13 of them public, 1,536 commits between them.
+37 repositories, 14 of them public, 1,536 commits between them.
 Mostly C++ 29%, JavaScript 27%, Python 10%, across 21 languages and 50 MB of tracked source.
-202 active days in the last year, longest run 134.
+203 active days in the last year, longest run 135.
 24% of commits land between 23:00 and 06:00, and the single busiest hour of the week is
 Sunday at 01:00.
-Last push 24 hours ago to [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) - `chore: rebuild profile [skip ci]`.
+Last push 9 minutes ago to [`dek`](https://github.com/UbhayAab/dek) - `Merge pull request #10 from UbhayAab/plan/ops-auth02-dek`.
 <!-- END:PROSE -->
 
 ## Work
@@ -86,81 +86,81 @@ A real next-token distribution from `llama3.1:8b`, measured on the machine descr
 No model runs to serve this page: the probabilities were computed once and committed, so the
 game has no runtime at all.
 
-> Per-layer embeddings let a model store capacity without **___**
+> The point of a type system is to make certain states **___**
 
 Which token does the model rank first? Open one to find out.
 
+<details><summary><code>of</code></summary>
+
+**No.** `of` is rank 3 at 14.7%. The model wanted `im` at 51.2%.
+
+| rank | token | probability | surprisal |
+|---|---|---|---|
+| 1 | `im` | 51.2% | 0.97 bits |
+| 2 | `un` | 22.9% | 2.13 bits |
+| 3 | `of` | 14.7% | 2.77 bits |
+| 4 | `...` | 6.0% | 4.06 bits |
+| 5 | `in` | 5.3% | 4.25 bits |
+
+</details>
+
+<details><summary><code>im</code></summary>
+
+**Correct.** The model's top token, at **51.2%** of the visible mass, carrying 0.97 bits.
+
+| rank | token | probability | surprisal |
+|---|---|---|---|
+| 1 | `im` | 51.2% | 0.97 bits |
+| 2 | `un` | 22.9% | 2.13 bits |
+| 3 | `of` | 14.7% | 2.77 bits |
+| 4 | `...` | 6.0% | 4.06 bits |
+| 5 | `in` | 5.3% | 4.25 bits |
+
+</details>
+
+<details><summary><code>un</code></summary>
+
+**No.** `un` is rank 2 at 22.9%. The model wanted `im` at 51.2%.
+
+| rank | token | probability | surprisal |
+|---|---|---|---|
+| 1 | `im` | 51.2% | 0.97 bits |
+| 2 | `un` | 22.9% | 2.13 bits |
+| 3 | `of` | 14.7% | 2.77 bits |
+| 4 | `...` | 6.0% | 4.06 bits |
+| 5 | `in` | 5.3% | 4.25 bits |
+
+</details>
+
 <details><summary><code>in</code></summary>
 
-**No.** `in` is rank 5 at 2.9%. The model wanted `incre` at 78.0%.
+**No.** `in` is rank 5 at 5.3%. The model wanted `im` at 51.2%.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `incre` | 78.0% | 0.36 bits |
-| 2 | `ne` | 7.2% | 3.79 bits |
-| 3 | `having` | 6.7% | 3.90 bits |
-| 4 | `requ` | 5.2% | 4.27 bits |
-| 5 | `in` | 2.9% | 5.11 bits |
+| 1 | `im` | 51.2% | 0.97 bits |
+| 2 | `un` | 22.9% | 2.13 bits |
+| 3 | `of` | 14.7% | 2.77 bits |
+| 4 | `...` | 6.0% | 4.06 bits |
+| 5 | `in` | 5.3% | 4.25 bits |
 
 </details>
 
-<details><summary><code>ne</code></summary>
+<details><summary><code>...</code></summary>
 
-**No.** `ne` is rank 2 at 7.2%. The model wanted `incre` at 78.0%.
+**No.** `...` is rank 4 at 6.0%. The model wanted `im` at 51.2%.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `incre` | 78.0% | 0.36 bits |
-| 2 | `ne` | 7.2% | 3.79 bits |
-| 3 | `having` | 6.7% | 3.90 bits |
-| 4 | `requ` | 5.2% | 4.27 bits |
-| 5 | `in` | 2.9% | 5.11 bits |
+| 1 | `im` | 51.2% | 0.97 bits |
+| 2 | `un` | 22.9% | 2.13 bits |
+| 3 | `of` | 14.7% | 2.77 bits |
+| 4 | `...` | 6.0% | 4.06 bits |
+| 5 | `in` | 5.3% | 4.25 bits |
 
 </details>
 
-<details><summary><code>requ</code></summary>
-
-**No.** `requ` is rank 4 at 5.2%. The model wanted `incre` at 78.0%.
-
-| rank | token | probability | surprisal |
-|---|---|---|---|
-| 1 | `incre` | 78.0% | 0.36 bits |
-| 2 | `ne` | 7.2% | 3.79 bits |
-| 3 | `having` | 6.7% | 3.90 bits |
-| 4 | `requ` | 5.2% | 4.27 bits |
-| 5 | `in` | 2.9% | 5.11 bits |
-
-</details>
-
-<details><summary><code>incre</code></summary>
-
-**Correct.** The model's top token, at **78.0%** of the visible mass, carrying 0.36 bits.
-
-| rank | token | probability | surprisal |
-|---|---|---|---|
-| 1 | `incre` | 78.0% | 0.36 bits |
-| 2 | `ne` | 7.2% | 3.79 bits |
-| 3 | `having` | 6.7% | 3.90 bits |
-| 4 | `requ` | 5.2% | 4.27 bits |
-| 5 | `in` | 2.9% | 5.11 bits |
-
-</details>
-
-<details><summary><code>having</code></summary>
-
-**No.** `having` is rank 3 at 6.7%. The model wanted `incre` at 78.0%.
-
-| rank | token | probability | surprisal |
-|---|---|---|---|
-| 1 | `incre` | 78.0% | 0.36 bits |
-| 2 | `ne` | 7.2% | 3.79 bits |
-| 3 | `having` | 6.7% | 3.90 bits |
-| 4 | `requ` | 5.2% | 4.27 bits |
-| 5 | `in` | 2.9% | 5.11 bits |
-
-</details>
-
-Today's puzzle carries **1.19 bits** of entropy out of a possible
+Today's puzzle carries **1.85 bits** of entropy out of a possible
 2.32, which is the polite way of saying the model is not confident either.
 A new one appears every day.
 
@@ -331,8 +331,8 @@ work look thinner than it is; their links are omitted rather than dangled.
 | Repo | Language | Commits | Size | Last push | |
 |---|---|---|---|---|---|
 | [`Priyanka_joshi`](https://github.com/UbhayAab/Priyanka_joshi) | JavaScript | 628 | 285 MB | 2025-03-27 |  |
-| [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) | JavaScript | 395 | 1.3 MB | 2026-12-14 | Config files for my GitHub profile. |
-| [`dek`](https://github.com/UbhayAab/dek) | TypeScript | 248 | 47 MB | 2026-11-12 | Soop - invite-only team chat. A Redtree product. |
+| [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) | JavaScript | 396 | 1.3 MB | 2026-12-15 | Config files for my GitHub profile. |
+| [`dek`](https://github.com/UbhayAab/dek) | TypeScript | 255 | 47 MB | 2026-12-16 | Soop - invite-only team chat. A Redtree product. |
 | [`JCF`](https://github.com/UbhayAab/JCF) | JavaScript | 179 | 2.4 MB | 2026-11-28 | Jarurat Care Foundation: HOPE Circle page and the Patient Navigator portal frontend. |
 | [`soop`](https://github.com/UbhayAab/soop) | JavaScript | 178 | 41 MB | 2026-09-14 | Soop - invite-only team chat. A Redtree product. |
 | [`trackerz`](https://github.com/UbhayAab/trackerz) | JavaScript | 135 | 19 MB | 2026-09-10 |  |
@@ -362,6 +362,7 @@ work look thinner than it is; their links are omitted rather than dangled.
 | [`JCF-Gda31885`](https://github.com/UbhayAab/JCF-Gda31885) | CSS | 3 | 960 KB | 2024-11-05 |  |
 | [`AyuSSm`](https://github.com/UbhayAab/AyuSSm) | Python | 2 | 31 KB | 2025-05-11 |  |
 | [`whatsapp_automation`](https://github.com/UbhayAab/whatsapp_automation) | JavaScript | 2 | 259 KB | 2025-04-19 |  |
+| [`leadscout`](https://github.com/UbhayAab/leadscout) | Python | 1 | 0.0 B | 2026-12-16 | Prospect and job-hunt funnel: find companies, crawl sites, find people and emails, v |
 | [`ean_gen`](https://github.com/UbhayAab/ean_gen) | HTML | 1 | 6.0 KB | 2026-09-10 | Simpe Generate EAN Stickers. Bring your own EANs |
 | [`horizon-campaign`](https://github.com/UbhayAab/horizon-campaign) | HTML | 1 | 253 KB | 2026-08-21 | Horizon campaign playbook for Jarurat Care: 8 stages, 20 cohorts, full email copy, b |
 | [`EmailScraper_JCF`](https://github.com/UbhayAab/EmailScraper_JCF) | Python | 1 | 79 KB | 2026-03-26 | Tried something |
@@ -381,11 +382,11 @@ work look thinner than it is; their links are omitted rather than dangled.
 
 <p align="center">
 <sub>
-Generated 15 Dec 2026 19:23 IST from 4 GraphQL points in 5.6s.
-Run #393. Rebuilds every 6 hours and on every push.
+Generated 16 Dec 2026 14:00 IST from 4 GraphQL points in 5.8s.
+Run #394. Rebuilds every 6 hours and on every push.
 <br>
 <b>This run could not see 31 private repositories</b>, so their numbers are carried
-forward from 14 Dec 2026 19:29 rather than dropped.
+forward from 15 Dec 2026 19:23 rather than dropped.
 <br>
 Every image on this page is generated by <a href="./scripts">a script in this repo</a> and committed as a file.
 Nothing is fetched from a third-party image service, so nothing here can break when one of them goes down.
