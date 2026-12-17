@@ -21,10 +21,10 @@
 <!-- BEGIN:PROSE -->
 37 repositories, 14 of them public, 1,536 commits between them.
 Mostly C++ 29%, JavaScript 27%, Python 10%, across 21 languages and 50 MB of tracked source.
-203 active days in the last year, longest run 135.
+204 active days in the last year, longest run 136.
 24% of commits land between 23:00 and 06:00, and the single busiest hour of the week is
 Sunday at 01:00.
-Last push 13 hours ago to [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) - `chore: rebuild profile [skip ci]`.
+Last push 6 hours ago to [`leadscout`](https://github.com/UbhayAab/leadscout) - `Improve live result quality`.
 <!-- END:PROSE -->
 
 ## Work
@@ -86,81 +86,81 @@ A real next-token distribution from `llama3.1:8b`, measured on the machine descr
 No model runs to serve this page: the probabilities were computed once and committed, so the
 game has no runtime at all.
 
-> The point of a type system is to make certain states **___**
+> Row level security in Postgres is enforced by the **___**
 
 Which token does the model rank first? Open one to find out.
 
-<details><summary><code>of</code></summary>
+<details><summary><code>setting</code></summary>
 
-**No.** `of` is rank 3 at 14.7%. The model wanted `im` at 51.2%.
-
-| rank | token | probability | surprisal |
-|---|---|---|---|
-| 1 | `im` | 51.2% | 0.97 bits |
-| 2 | `un` | 22.9% | 2.13 bits |
-| 3 | `of` | 14.7% | 2.77 bits |
-| 4 | `...` | 6.0% | 4.06 bits |
-| 5 | `in` | 5.3% | 4.25 bits |
-
-</details>
-
-<details><summary><code>im</code></summary>
-
-**Correct.** The model's top token, at **51.2%** of the visible mass, carrying 0.97 bits.
+**No.** `setting` is rank 5 at 5.5%. The model wanted `security` at 66.5%.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `im` | 51.2% | 0.97 bits |
-| 2 | `un` | 22.9% | 2.13 bits |
-| 3 | `of` | 14.7% | 2.77 bits |
-| 4 | `...` | 6.0% | 4.06 bits |
-| 5 | `in` | 5.3% | 4.25 bits |
+| 1 | `security` | 66.5% | 0.59 bits |
+| 2 | `row` | 14.6% | 2.78 bits |
+| 3 | `'` | 7.1% | 3.82 bits |
+| 4 | `policy` | 6.4% | 3.97 bits |
+| 5 | `setting` | 5.5% | 4.19 bits |
 
 </details>
 
-<details><summary><code>un</code></summary>
+<details><summary><code>row</code></summary>
 
-**No.** `un` is rank 2 at 22.9%. The model wanted `im` at 51.2%.
+**No.** `row` is rank 2 at 14.6%. The model wanted `security` at 66.5%.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `im` | 51.2% | 0.97 bits |
-| 2 | `un` | 22.9% | 2.13 bits |
-| 3 | `of` | 14.7% | 2.77 bits |
-| 4 | `...` | 6.0% | 4.06 bits |
-| 5 | `in` | 5.3% | 4.25 bits |
+| 1 | `security` | 66.5% | 0.59 bits |
+| 2 | `row` | 14.6% | 2.78 bits |
+| 3 | `'` | 7.1% | 3.82 bits |
+| 4 | `policy` | 6.4% | 3.97 bits |
+| 5 | `setting` | 5.5% | 4.19 bits |
 
 </details>
 
-<details><summary><code>in</code></summary>
+<details><summary><code>security</code></summary>
 
-**No.** `in` is rank 5 at 5.3%. The model wanted `im` at 51.2%.
+**Correct.** The model's top token, at **66.5%** of the visible mass, carrying 0.59 bits.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `im` | 51.2% | 0.97 bits |
-| 2 | `un` | 22.9% | 2.13 bits |
-| 3 | `of` | 14.7% | 2.77 bits |
-| 4 | `...` | 6.0% | 4.06 bits |
-| 5 | `in` | 5.3% | 4.25 bits |
+| 1 | `security` | 66.5% | 0.59 bits |
+| 2 | `row` | 14.6% | 2.78 bits |
+| 3 | `'` | 7.1% | 3.82 bits |
+| 4 | `policy` | 6.4% | 3.97 bits |
+| 5 | `setting` | 5.5% | 4.19 bits |
 
 </details>
 
-<details><summary><code>...</code></summary>
+<details><summary><code>'</code></summary>
 
-**No.** `...` is rank 4 at 6.0%. The model wanted `im` at 51.2%.
+**No.** `'` is rank 3 at 7.1%. The model wanted `security` at 66.5%.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `im` | 51.2% | 0.97 bits |
-| 2 | `un` | 22.9% | 2.13 bits |
-| 3 | `of` | 14.7% | 2.77 bits |
-| 4 | `...` | 6.0% | 4.06 bits |
-| 5 | `in` | 5.3% | 4.25 bits |
+| 1 | `security` | 66.5% | 0.59 bits |
+| 2 | `row` | 14.6% | 2.78 bits |
+| 3 | `'` | 7.1% | 3.82 bits |
+| 4 | `policy` | 6.4% | 3.97 bits |
+| 5 | `setting` | 5.5% | 4.19 bits |
 
 </details>
 
-Today's puzzle carries **1.85 bits** of entropy out of a possible
+<details><summary><code>policy</code></summary>
+
+**No.** `policy` is rank 4 at 6.4%. The model wanted `security` at 66.5%.
+
+| rank | token | probability | surprisal |
+|---|---|---|---|
+| 1 | `security` | 66.5% | 0.59 bits |
+| 2 | `row` | 14.6% | 2.78 bits |
+| 3 | `'` | 7.1% | 3.82 bits |
+| 4 | `policy` | 6.4% | 3.97 bits |
+| 5 | `setting` | 5.5% | 4.19 bits |
+
+</details>
+
+Today's puzzle carries **1.55 bits** of entropy out of a possible
 2.32, which is the polite way of saying the model is not confident either.
 A new one appears every day.
 
@@ -331,7 +331,7 @@ work look thinner than it is; their links are omitted rather than dangled.
 | Repo | Language | Commits | Size | Last push | |
 |---|---|---|---|---|---|
 | [`Priyanka_joshi`](https://github.com/UbhayAab/Priyanka_joshi) | JavaScript | 628 | 285 MB | 2025-03-27 |  |
-| [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) | JavaScript | 397 | 1.3 MB | 2026-12-16 | Config files for my GitHub profile. |
+| [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) | JavaScript | 398 | 1.3 MB | 2026-12-16 | Config files for my GitHub profile. |
 | [`dek`](https://github.com/UbhayAab/dek) | TypeScript | 255 | 47 MB | 2026-12-16 | Soop - invite-only team chat. A Redtree product. |
 | [`JCF`](https://github.com/UbhayAab/JCF) | JavaScript | 179 | 2.4 MB | 2026-11-28 | Jarurat Care Foundation: HOPE Circle page and the Patient Navigator portal frontend. |
 | [`soop`](https://github.com/UbhayAab/soop) | JavaScript | 178 | 41 MB | 2026-09-14 | Soop - invite-only team chat. A Redtree product. |
@@ -354,12 +354,12 @@ work look thinner than it is; their links are omitted rather than dangled.
 | [`maya-bridge-demo-canva-artifact`](https://github.com/UbhayAab/maya-bridge-demo-canva-artifact) | - | 7 | 60 MB | 2026-09-10 | Public Canva import artifact for Maya and the Tiny Bridge prototype |
 | [`Nexus`](https://github.com/UbhayAab/Nexus) | Kotlin | 7 | 1.2 MB | 2025-10-05 |  |
 | [`Ngo_SafaltaSetu`](https://github.com/UbhayAab/Ngo_SafaltaSetu) | HTML | 6 | 177 KB | 2025-12-10 |  |
+| [`leadscout`](https://github.com/UbhayAab/leadscout) | Python | 5 | 98 KB | 2026-12-17 | Prospect and job-hunt funnel: find companies, crawl sites, find people and emails, v |
 | [`robotics`](https://github.com/UbhayAab/robotics) | JavaScript | 5 | 212 KB | 2026-09-10 |  |
 | [`MegaSeleniumBot`](https://github.com/UbhayAab/MegaSeleniumBot) | Jupyter Notebook | 5 | 141 MB | 2025-07-21 |  |
 | [`jcf-system-design`](https://github.com/UbhayAab/jcf-system-design) | JavaScript | 4 | 27 MB | 2026-12-10 | HLD and LLD of Patient Navigator, Dek and Arc, with their code (no data, no keys) |
 | [`context-lab`](https://github.com/UbhayAab/context-lab) | TypeScript | 4 | 251 KB | 2026-11-16 | Test a context release across agent harnesses and models (Claude Code, Codex, Grok B |
 | [`Meloaa`](https://github.com/UbhayAab/Meloaa) | HTML | 4 | 64 KB | 2026-02-25 | Assignment |
-| [`leadscout`](https://github.com/UbhayAab/leadscout) | Python | 3 | 59 KB | 2026-12-16 | Prospect and job-hunt funnel: find companies, crawl sites, find people and emails, v |
 | [`JCF-Gda31885`](https://github.com/UbhayAab/JCF-Gda31885) | CSS | 3 | 960 KB | 2024-11-05 |  |
 | [`AyuSSm`](https://github.com/UbhayAab/AyuSSm) | Python | 2 | 31 KB | 2025-05-11 |  |
 | [`whatsapp_automation`](https://github.com/UbhayAab/whatsapp_automation) | JavaScript | 2 | 259 KB | 2025-04-19 |  |
@@ -382,11 +382,11 @@ work look thinner than it is; their links are omitted rather than dangled.
 
 <p align="center">
 <sub>
-Generated 17 Dec 2026 02:31 IST from 4 GraphQL points in 5.5s.
-Run #395. Rebuilds every 6 hours and on every push.
+Generated 17 Dec 2026 11:18 IST from 4 GraphQL points in 5.7s.
+Run #396. Rebuilds every 6 hours and on every push.
 <br>
 <b>This run could not see 31 private repositories</b>, so their numbers are carried
-forward from 16 Dec 2026 14:00 rather than dropped.
+forward from 17 Dec 2026 02:31 rather than dropped.
 <br>
 Every image on this page is generated by <a href="./scripts">a script in this repo</a> and committed as a file.
 Nothing is fetched from a third-party image service, so nothing here can break when one of them goes down.
