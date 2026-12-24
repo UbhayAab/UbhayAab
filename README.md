@@ -21,10 +21,10 @@
 <!-- BEGIN:PROSE -->
 37 repositories, 14 of them public, 1,536 commits between them.
 Mostly C++ 29%, JavaScript 27%, Python 10%, across 21 languages and 50 MB of tracked source.
-210 active days in the last year, longest run 142.
+211 active days in the last year, longest run 143.
 24% of commits land between 23:00 and 06:00, and the single busiest hour of the week is
 Sunday at 01:00.
-Last push 9 hours ago to [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) - `chore: rebuild profile [skip ci]`.
+Last push 7 hours ago to [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) - `chore: rebuild profile [skip ci]`.
 <!-- END:PROSE -->
 
 ## Work
@@ -86,81 +86,81 @@ A real next-token distribution from `llama3.1:8b`, measured on the machine descr
 No model runs to serve this page: the probabilities were computed once and committed, so the
 game has no runtime at all.
 
-> The biggest risk in a database migration is **___**
+> Documentation rots faster than code because **___**
 
 Which token does the model rank first? Open one to find out.
 
-<details><summary><code>...</code></summary>
+<details><summary><code>people</code></summary>
 
-**No.** `...` is rank 4 at 8.7%. The model wanted `data` at 62.9%.
+**No.** `people` is rank 4 at 4.3%. The model wanted `it` at 78.8%.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `data` | 62.9% | 0.67 bits |
-| 2 | `losing` | 11.0% | 3.19 bits |
-| 3 | `the` | 9.3% | 3.43 bits |
-| 4 | `...` | 8.7% | 3.52 bits |
-| 5 | `that` | 8.1% | 3.62 bits |
+| 1 | `it` | 78.8% | 0.34 bits |
+| 2 | `...` | 7.2% | 3.80 bits |
+| 3 | `code` | 6.0% | 4.06 bits |
+| 4 | `people` | 4.3% | 4.54 bits |
+| 5 | `the` | 3.7% | 4.74 bits |
+
+</details>
+
+<details><summary><code>it</code></summary>
+
+**Correct.** The model's top token, at **78.8%** of the visible mass, carrying 0.34 bits.
+
+| rank | token | probability | surprisal |
+|---|---|---|---|
+| 1 | `it` | 78.8% | 0.34 bits |
+| 2 | `...` | 7.2% | 3.80 bits |
+| 3 | `code` | 6.0% | 4.06 bits |
+| 4 | `people` | 4.3% | 4.54 bits |
+| 5 | `the` | 3.7% | 4.74 bits |
+
+</details>
+
+<details><summary><code>...</code></summary>
+
+**No.** `...` is rank 2 at 7.2%. The model wanted `it` at 78.8%.
+
+| rank | token | probability | surprisal |
+|---|---|---|---|
+| 1 | `it` | 78.8% | 0.34 bits |
+| 2 | `...` | 7.2% | 3.80 bits |
+| 3 | `code` | 6.0% | 4.06 bits |
+| 4 | `people` | 4.3% | 4.54 bits |
+| 5 | `the` | 3.7% | 4.74 bits |
 
 </details>
 
 <details><summary><code>the</code></summary>
 
-**No.** `the` is rank 3 at 9.3%. The model wanted `data` at 62.9%.
+**No.** `the` is rank 5 at 3.7%. The model wanted `it` at 78.8%.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `data` | 62.9% | 0.67 bits |
-| 2 | `losing` | 11.0% | 3.19 bits |
-| 3 | `the` | 9.3% | 3.43 bits |
-| 4 | `...` | 8.7% | 3.52 bits |
-| 5 | `that` | 8.1% | 3.62 bits |
+| 1 | `it` | 78.8% | 0.34 bits |
+| 2 | `...` | 7.2% | 3.80 bits |
+| 3 | `code` | 6.0% | 4.06 bits |
+| 4 | `people` | 4.3% | 4.54 bits |
+| 5 | `the` | 3.7% | 4.74 bits |
 
 </details>
 
-<details><summary><code>that</code></summary>
+<details><summary><code>code</code></summary>
 
-**No.** `that` is rank 5 at 8.1%. The model wanted `data` at 62.9%.
+**No.** `code` is rank 3 at 6.0%. The model wanted `it` at 78.8%.
 
 | rank | token | probability | surprisal |
 |---|---|---|---|
-| 1 | `data` | 62.9% | 0.67 bits |
-| 2 | `losing` | 11.0% | 3.19 bits |
-| 3 | `the` | 9.3% | 3.43 bits |
-| 4 | `...` | 8.7% | 3.52 bits |
-| 5 | `that` | 8.1% | 3.62 bits |
+| 1 | `it` | 78.8% | 0.34 bits |
+| 2 | `...` | 7.2% | 3.80 bits |
+| 3 | `code` | 6.0% | 4.06 bits |
+| 4 | `people` | 4.3% | 4.54 bits |
+| 5 | `the` | 3.7% | 4.74 bits |
 
 </details>
 
-<details><summary><code>losing</code></summary>
-
-**No.** `losing` is rank 2 at 11.0%. The model wanted `data` at 62.9%.
-
-| rank | token | probability | surprisal |
-|---|---|---|---|
-| 1 | `data` | 62.9% | 0.67 bits |
-| 2 | `losing` | 11.0% | 3.19 bits |
-| 3 | `the` | 9.3% | 3.43 bits |
-| 4 | `...` | 8.7% | 3.52 bits |
-| 5 | `that` | 8.1% | 3.62 bits |
-
-</details>
-
-<details><summary><code>data</code></summary>
-
-**Correct.** The model's top token, at **62.9%** of the visible mass, carrying 0.67 bits.
-
-| rank | token | probability | surprisal |
-|---|---|---|---|
-| 1 | `data` | 62.9% | 0.67 bits |
-| 2 | `losing` | 11.0% | 3.19 bits |
-| 3 | `the` | 9.3% | 3.43 bits |
-| 4 | `...` | 8.7% | 3.52 bits |
-| 5 | `that` | 8.1% | 3.62 bits |
-
-</details>
-
-Today's puzzle carries **1.69 bits** of entropy out of a possible
+Today's puzzle carries **1.16 bits** of entropy out of a possible
 2.32, which is the polite way of saying the model is not confident either.
 A new one appears every day.
 
@@ -331,7 +331,7 @@ work look thinner than it is; their links are omitted rather than dangled.
 | Repo | Language | Commits | Size | Last push | |
 |---|---|---|---|---|---|
 | [`Priyanka_joshi`](https://github.com/UbhayAab/Priyanka_joshi) | JavaScript | 628 | 285 MB | 2025-03-27 |  |
-| [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) | JavaScript | 419 | 1.8 MB | 2026-12-23 | Config files for my GitHub profile. |
+| [`UbhayAab`](https://github.com/UbhayAab/UbhayAab) | JavaScript | 420 | 1.8 MB | 2026-12-23 | Config files for my GitHub profile. |
 | [`dek`](https://github.com/UbhayAab/dek) | TypeScript | 255 | 47 MB | 2026-12-16 | Soop - invite-only team chat. A Redtree product. |
 | [`JCF`](https://github.com/UbhayAab/JCF) | JavaScript | 179 | 2.4 MB | 2026-11-28 | Jarurat Care Foundation: HOPE Circle page and the Patient Navigator portal frontend. |
 | [`soop`](https://github.com/UbhayAab/soop) | JavaScript | 178 | 41 MB | 2026-09-14 | Soop - invite-only team chat. A Redtree product. |
@@ -382,11 +382,11 @@ work look thinner than it is; their links are omitted rather than dangled.
 
 <p align="center">
 <sub>
-Generated 24 Dec 2026 04:24 IST from 4 GraphQL points in 6.1s.
-Run #417. Rebuilds every 6 hours and on every push.
+Generated 24 Dec 2026 11:29 IST from 4 GraphQL points in 6.6s.
+Run #418. Rebuilds every 6 hours and on every push.
 <br>
 <b>This run could not see 31 private repositories</b>, so their numbers are carried
-forward from 23 Dec 2026 19:14 rather than dropped.
+forward from 24 Dec 2026 04:24 rather than dropped.
 <br>
 Every image on this page is generated by <a href="./scripts">a script in this repo</a> and committed as a file.
 Nothing is fetched from a third-party image service, so nothing here can break when one of them goes down.
